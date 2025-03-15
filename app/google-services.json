@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562758255818",
+    "project_id": "studentmanager-f345d",
+    "storage_bucket": "studentmanager-f345d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562758255818:android:95178f288265eeb3042033",
+        "android_client_info": {
+          "package_name": "com.hasnain.studentsmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3_jWLJjX9-N-TJqygXWj4e5BUO3a-uDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

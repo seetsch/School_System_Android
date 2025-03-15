@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    >
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <TextView
+            android:id="@+id/tv_enter_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter Your Name"
+            android:textColor="#2355C4"
+            android:textFontWeight="800"
+            android:layout_marginStart="20dp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="50dp"
+            tools:targetApi="p" />
+
+        <!--        <TextView-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:text="login"-->
+        <!--            android:textColor="#222741"-->
+        <!--            android:lineHeight="40dp"-->
+        <!--            android:textFontWeight="800"-->
+        <!--            android:layout_marginStart="15dp"-->
+        <!--            android:textSize="28sp"-->
+        <!--            android:layout_marginTop="15dp"-->
+        <!--            tools:targetApi="p" />-->
+
+        <!--        <TextView-->
+        <!--            android:layout_width="match_parent"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:text="@string/it_is_quick_and_easy_to_log_in_enter_your_email_and_password_below"-->
+        <!--            android:textColor="#75788D"-->
+        <!--            android:fontFamily="@font/manrope"-->
+        <!--            android:lineHeight="24dp"-->
+        <!--            android:textFontWeight="400"-->
+        <!--            android:layout_marginStart="15dp"-->
+        <!--            android:layout_marginEnd="30dp"-->
+        <!--            android:textSize="16sp"-->
+        <!--            android:layout_marginTop="10dp"-->
+        <!--            tools:targetApi="p" />-->
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/et_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:inputType="textEmailAddress"
+            android:layout_below="@+id/tv_enter_name"
+            android:textColorHint="#75788D"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginTop="100dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:textColor="@color/black"
+
+                />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+
+
+    </RelativeLayout>
+</ScrollView>
+    <Button
+        android:id="@+id/login_btn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Next"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textFontWeight="600"
+        android:backgroundTint="#2355C4"
+        android:layout_marginTop="70dp"
+        android:layout_marginBottom="40dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        tools:targetApi="p"
+        />
+</RelativeLayout>

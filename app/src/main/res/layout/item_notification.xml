@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:paddingVertical="20dp"
+        android:layout_marginTop="10dp"
+        >
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/notification_background"
+            android:padding="10dp"
+
+            android:layout_marginStart="15dp"
+            android:src="@drawable/ic_missing" />
+
+
+
+        <TextView
+            android:id="@+id/tv_student_name_notif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student name"
+            android:textColor="#222741"
+            android:layout_marginStart="80dp"
+            android:layout_marginTop="6dp"
+            android:lineHeight="24dp"
+            android:textFontWeight="600"
+            android:textSize="14sp"
+            tools:targetApi="p" />
+
+        <TextView
+            android:id="@+id/tv_not_submitted_fee_notif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1000 RS Not Submitted yet"
+            android:textSize="12sp"
+            android:layout_marginTop="25dp"
+            android:layout_marginStart="80dp"
+            android:textColor="#75788D"
+            android:textFontWeight="500"
+            android:lineHeight="24dp"
+            tools:targetApi="p" />
+
+        <TextView
+            android:id="@+id/tv_time_notif"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="just_now"
+            android:textSize="12sp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="20dp"
+            android:textColor="#75788D"
+            android:textFontWeight="400"
+            android:lineHeight="24dp"
+            tools:targetApi="p" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

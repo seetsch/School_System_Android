@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Welcome Message -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome back,"
+            android:textSize="16sp"
+            android:textColor="@color/LightText" />
+
+        <TextView
+            android:id="@+id/tv_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="David Richardson!"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Total Students Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/liblue500">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Students"
+                    android:textColor="@color/white"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tv_total_students"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="25sp"
+                    android:textStyle="bold"
+                    android:layout_gravity="end"
+                    android:layout_margin="20dp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_alignParentRight="true"
+                    android:textColor="@color/white" />
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Edit Students Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Students"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Grid Layout -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="2"
+            android:alignmentMode="alignMargins"
+            android:rowOrderPreserved="false"
+            android:layout_marginTop="8dp"
+            android:paddingHorizontal="10dp"
+            android:layout_marginBottom="8dp">
+
+            <!-- Specialist Service Item Template -->
+            <!-- Repeat this item for each service in the grid (Tooth, Eye, Lungs, etc.) -->
+
+            <!-- Tooth Icon and Text -->
+            <LinearLayout
+                android:id="@+id/card_add_student"
+
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:gravity="center"
+                android:elevation="10dp"
+                android:padding="10dp"
+                android:layout_margin="8dp"
+
+                android:background="@drawable/white_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_add_student"
+                    android:contentDescription="Tooth Icon"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Add New Student"
+                    android:gravity="center_horizontal"
+
+                    android:textColor="@color/black"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/card_view_students"
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:elevation="10dp"
+                android:padding="10dp"
+                android:gravity="center"
+                android:layout_margin="8dp"
+                android:background="@drawable/white_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_students"
+                    android:contentDescription="Tooth Icon"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="View Students"
+                    android:gravity="center_horizontal"
+
+                    android:textColor="@color/black"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/card_pending_fee"
+
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:elevation="10dp"
+                android:padding="10dp"
+                android:gravity="center"
+                android:layout_margin="8dp"
+                android:background="@drawable/white_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_pending"
+                    android:contentDescription="Tooth Icon"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pending Fee"
+                    android:textColor="@color/black"
+                    android:gravity="center_horizontal"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/card_submitted_fee"
+
+                android:layout_width="0dp"
+                android:layout_height="100dp"
+                android:orientation="vertical"
+                android:layout_columnWeight="1"
+                android:elevation="10dp"
+                android:padding="10dp"
+                android:gravity="center"
+                android:layout_margin="8dp"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/white_bg">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:src="@drawable/ic_submitted"
+                    android:contentDescription="Tooth Icon"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Submitted Fee"
+                    android:gravity="center_horizontal"
+
+                    android:textColor="@color/black"
+                    android:textSize="10sp"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+<!--            <LinearLayout-->
+<!--                android:id="@+id/card_bmi_calculator"-->
+
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="100dp"-->
+<!--                android:orientation="vertical"-->
+<!--                android:layout_columnWeight="1"-->
+<!--                android:gravity="center"-->
+<!--                android:elevation="10dp"-->
+<!--                android:padding="10dp"-->
+<!--                android:layout_margin="8dp"-->
+<!--                android:background="@drawable/white_bg">-->
+
+<!--                <ImageView-->
+<!--                    android:layout_width="30dp"-->
+<!--                    android:layout_height="30dp"-->
+<!--                    android:src="@drawable/ic_bmi_calculator"-->
+<!--                    android:contentDescription="Tooth Icon"/>-->
+
+<!--                <TextView-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="BMI Calculator"-->
+<!--                    android:gravity="center_horizontal"-->
+
+<!--                    android:textColor="@color/black"-->
+<!--                    android:textSize="10sp"-->
+<!--                    android:layout_marginTop="8dp"/>-->
+<!--            </LinearLayout>-->
+
+
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>
